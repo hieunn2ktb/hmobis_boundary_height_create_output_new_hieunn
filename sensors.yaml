@@ -1,0 +1,180 @@
+calib_update_time: 2024/1/11
+camera_cfg_for_SDK:
+  color_map:
+    front: /fish_front_camera/compressed
+    back: /fish_back_camera/compressed
+    left: /fish_left_camera/compressed
+    right: /fish_right_camera/compressed
+  target_detection:
+    front: /fish_front_camera/compressed
+sensors:
+  lidar:
+    - topic: /middle/rslidar_packets_unique
+      lidar_type: RSP128
+      split_angle: 0
+      is_scans_packet: true
+      is_base: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_tm_ruby_plus
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        x: 1.19
+        roll: -0.01614500023424625
+        y: 0
+        pitch: 0.006211000157870036
+        z: 1.988213
+        yaw: -1.567075967788696
+    - topic: /left/rslidar_packets_unique
+      lidar_type: RSBPV4
+      is_scans_packet: true
+      difop_packet_topic: /left/rslidar_packets_difop
+      calibration:
+        frame: lidar_lm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        yaw: 0.01367106381803751
+        roll: -1.56829047203064
+        x: 1.267515897750854
+        y: 0.6255762577056885
+        pitch: 0.01336773376291373
+        z: 1.678779125213623
+    - topic: /right/rslidar_packets_unique
+      is_scans_packet: true
+      difop_packet_topic: /right/rslidar_packets_difop
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_rm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        pitch: 0.01642403413137913
+        y: -0.7070552706718445
+        z: 1.689102530479431
+        x: 1.228668451309204
+        yaw: -0.009894811548292637
+        roll: 1.587915062904358
+    - topic: /back/rslidar_packets_unique
+      is_scans_packet: true
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_bm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        x: -0.7352372407913208
+        z: 0.8054821491241455
+        yaw: -1.574499249458313
+        y: 0.03102599084377289
+        pitch: 0.02184294609527159
+        roll: 1.574735879898071
+    - topic: /front/rslidar_packets_unique
+      is_scans_packet: true
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_fm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        y: 0.3076972365379333
+        x: 3.72027063369751
+        roll: -1.508326053619385
+        yaw: -1.521629571914673
+        pitch: 1.564650537888932
+        z: 0.5266371369361877
+  camera:
+    - topic: /fish_left_camera/compressed
+      SN: H190X-G10120525
+      parse: false
+      CameraModel: fisheye
+      calibration:
+        frame: fish_left_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 1.228999972343445
+          y: 0.7720000147819519
+          z: 1.61899995803833
+          roll: -2.075599908828735
+          pitch: 0.01350000035017729
+          yaw: 0.06449999660253525
+        CameraIntMat: [512.1265244468, 0.0, 950.5781635862, 0.0, 512.4547313794, 532.2963311067, 0.0, 0.0, 1.0]
+        DistCoeff: [0.1340723215, -0.0308850757, -0.0054267666, 0.0020728481]
+        ImageSize: [1920, 1080]
+      time_compensation: 0
+      time_compensation_checked: false
+    - topic: /fish_right_camera/compressed
+      SN: H190X-G10120523
+      parse: false
+      CameraModel: fisheye
+      calibration:
+        frame: fish_right_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 1.167400002479553
+          y: -0.6980000138282776
+          z: 1.588899970054626
+          roll: -2.107100009918213
+          pitch: -0.01879999972879887
+          yaw: 3.12719988822937
+        CameraIntMat: [511.3797277439, 0.0, 950.5781635862, 0.0, 511.7311079849, 527.6627694992, 0.0, 0.0, 1.0]
+        DistCoeff: [0.1334775952, -0.0299686041, -0.0056382459, 0.0020837131]
+        ImageSize: [1920, 1080]
+      time_compensation: 0
+      time_compensation_checked: false
+    - topic: /fish_front_camera/compressed
+      SN: H190XA-G10301610
+      parse: false
+      CameraModel: fisheye
+      calibration:
+        frame: fish_front_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 3.819000005722046
+          y: 0
+          z: 0.5080000162124634
+          roll: -2.099100112915039
+          pitch: 0.001000000047497451
+          yaw: -1.580000042915344
+        CameraIntMat: [510.1438824518, 0.0, 955.4508174172, 0.0, 510.0319944944, 539.4875800703, 0.0, 0.0, 1.0]
+        DistCoeff: [0.1347182050, -0.0356020408, -0.0011309014, 0.0008339326]
+        ImageSize: [1920, 1080]
+      time_compensation: 0
+      time_compensation_checked: false
+    - topic: /fish_back_camera/compressed
+      SN: H190XA-G10301635
+      parse: false
+      CameraModel: fisheye
+      calibration:
+        frame: fish_back_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: -0.8050000071525574
+          y: 0.001000000047497451
+          z: 0.7096999883651733
+          roll: -2.097599983215332
+          pitch: -0.004800000227987766
+          yaw: 1.580999970436096
+        CameraIntMat: [510.2772177306, 0.0, 959.7446282995, 0.0, 510.2508552671, 538.6841450273, 0.0, 0.0, 1.0]
+        DistCoeff: [0.1331785487, -0.0316008805, -0.0042409940, 0.0017008328]
+        ImageSize: [1920, 1080]
+      time_compensation: 0
+      time_compensation_checked: false
+  rtk:
+    imu_topic: /rs/imu
+    odom_topic: /rs/odom
+    gps_topic: /rs/gps
+    calibration:
+      frame: rtk
+      base_link: vehicle
+      euler_convention: R=Rz*Ry*Rx
+      x: 0
+      y: 0
+      z: 0
+      roll: 0
+      pitch: 0
+      yaw: 0
